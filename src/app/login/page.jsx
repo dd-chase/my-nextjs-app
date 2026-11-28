@@ -57,7 +57,7 @@ export default function LoginPage() {
         <div className="mb-7 flex items-center justify-between border-b border-white/10 pb-4 text-[11px] font-mono tracking-widest text-slate-300/80 uppercase">
           <span className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-teal-400 shadow-[0_0_10px_#2dd4bf]" />
-            AETHER // NODE 09
+            AETHER // NODE 10 - UPDATED
           </span>
           <span className="rounded-md border border-white/15 bg-white/[0.06] px-2 py-0.5 text-[10px] text-amber-200/90">
             ENCRYPTED
